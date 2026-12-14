@@ -1,0 +1,21 @@
+# How FaceMatcher releases are numbered and tagged (SOL-SMR-007, rule 1 and section 8).
+# Read by the version registry. The header of each release is the VERSION file.
+solution: TODO-solution-code
+model: A
+release_pattern: MAJOR.MINOR.PATCH(-customer_tag.build)   # Semantic Versioning
+tag_patterns:                  # one per kind, so the registry can classify every tag
+  ga:          '^v\d+\.\d+\.\d+$'
+  customer:    '^v\d+\.\d+\.\d+-(?!(?:dev|rc|tmp|SNAPSHOT)\b)[a-z0-9_]+\.\d+$'
+  pre-release: '^v\d+\.\d+\.\d+-(?:(?!(?:dev|rc|tmp|SNAPSHOT)\b)[a-z0-9_]+\.\d+\.)?rc\.\d+$'
+  internal:    '^v\d+\.\d+\.\d+-tmp\..+$'   # never delivered
+  ignore:      []
+variant_patterns: []
+canonical_repository: github.com/innovatrics/facematcher
+former_repositories: []
+manifest_format: VERSION       # Docker Compose + .env; the images are pinned in .env and the compose files
+customer_facing_number_differs: false
+supported_lines:
+  - line: "1.0"                # FaceMatcher UI
+    end_of_support: TODO       # set by the Solution Manager
+  - line: "0.0"                # SmartFace Station, the former web UI
+    end_of_support: TODO       # set by the Solution Manager
