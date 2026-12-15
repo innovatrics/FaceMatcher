@@ -2,7 +2,7 @@
 
 Every release is a Git tag `<release>` and a GitHub release of this repository. The numbering is described in the README, section [Versioning](README.md#versioning).
 
-## 4.43.2 - 2026-12-14
+## 4.43.2 - 2026-12-15
 
 | Component      | Version           |
 | -------------- | ----------------- |

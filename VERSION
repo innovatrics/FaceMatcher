@@ -1,11 +1,11 @@
-# FaceMatcher release manifest header (SOL-SMR-007 Solution Versioning Agreement).
+# The FaceMatcher release this directory holds, and the versions of its components.
 # One file per release; the Git tag <release> points at the commit that holds it.
 # The images themselves are pinned in .env, docker-compose.override.yml and
 # dependencies/docker-compose.yml; the versions below repeat those pins.
-solution: TODO-solution-code
+solution: S.SCE
 release: 4.43.2
 kind: ga
-date: 2026-12-14
+date: 2026-12-15
 components:
   vpp-platform: v5_4.43.0.10149   # service, registry.dot.innovatrics.com/vpp/, VERSION in .env
   face-matcher-ui: 2.1.1          # frontend, registry.dot.innovatrics.com/border-control/, FACE_MATCHER_UI_VERSION in .env

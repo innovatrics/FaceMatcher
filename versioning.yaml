@@ -1,11 +1,11 @@
-# How FaceMatcher releases are numbered and tagged (SOL-SMR-007, rule 1 and section 8).
-# Read by the version registry. The header of each release is the VERSION file.
-solution: TODO-solution-code
+# How FaceMatcher releases are numbered and tagged. The VERSION file describes one release;
+# this file describes the scheme all of them follow.
+solution: S.SCE
 model: A
 # The first two numbers are the platform's (VPP 4.43.x); the third is FaceMatcher's own and counts
 # every release of this package on that platform line. It starts at 1 again on a new platform line.
 release_pattern: PLATFORM_MAJOR.PLATFORM_MINOR.RELEASE(-customer_tag.build)
-tag_patterns:                  # one per kind, so the registry can classify every tag
+tag_patterns:                  # one per kind of build, so every tag can be classified
   ga:          '^\d+\.\d+\.\d+$'
   customer:    '^\d+\.\d+\.\d+-(?!(?:dev|rc|tmp|SNAPSHOT)\b)[a-z0-9_]+\.\d+$'
   pre-release: '^\d+\.\d+\.\d+-(?:(?!(?:dev|rc|tmp|SNAPSHOT)\b)[a-z0-9_]+\.\d+\.)?rc\.\d+$'
@@ -18,4 +18,4 @@ manifest_format: VERSION       # Docker Compose + .env; the images are pinned in
 customer_facing_number_differs: false
 supported_lines:
   - line: "4.43"               # platform 4.43.x
-    end_of_support: TODO       # set by the Solution Manager
+    end_of_support: null       # not announced yet
