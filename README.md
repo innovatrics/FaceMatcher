@@ -137,7 +137,7 @@ FaceMatcher UI has the login on by default. The line `KEYCLOAK_AUTHENTICATION_EN
 
 ## Versioning
 
-A release of FaceMatcher is a Git tag `v<release>` and a GitHub release of this repository. The number is FaceMatcher's own ([Semantic Versioning](https://semver.org/)); it is neither the platform's nor FaceMatcher UI's.
+A release of FaceMatcher is a Git tag `<release>` and a GitHub release of this repository. The number is FaceMatcher's own ([Semantic Versioning](https://semver.org/)); it is neither the platform's nor FaceMatcher UI's.
 
 - `VERSION` - the release this directory holds, and the versions of its components. The images are pinned in `.env` and the compose files.
 - `CHANGELOG.md` - what changed in each release
@@ -145,8 +145,8 @@ A release of FaceMatcher is a Git tag `v<release>` and a GitHub release of this 
 
 | Release | Platform          | Web UI                        |
 | ------- | ----------------- | ----------------------------- |
-| v1.0.0  | `v5_4.43.0.10149` | FaceMatcher UI `2.1.1`        |
-| v0.0.1  | `v5_4.43.0.10149` | SmartFace Station `v5_1.33.0` |
+| 1.0.0   | `v5_4.43.0.10149` | FaceMatcher UI `2.1.1`        |
+| 0.0.1   | `v5_4.43.0.10149` | SmartFace Station `v5_1.33.0` |
 
 ## Upgrade
 
@@ -157,11 +157,11 @@ A release of FaceMatcher is a Git tag `v<release>` and a GitHub release of this 
 
 A site with the login on: a new version of this package brings `.env.face-matcher-ui` and `docker-compose.override.yml` as shipped, with the login off. Carry the login block and the two uncommented lines over before `run.sh`, and check afterwards that the UI still asks for the login. `secrets/` is not touched.
 
-## Upgrading from v0.0.1
+## Upgrading from 0.0.1
 
-v0.0.1 ran SmartFace Station, the former web UI. v1.0.0 runs FaceMatcher UI 2.1.1 in its place, on the same port. The old names are gone, without aliases:
+0.0.1 ran SmartFace Station, the former web UI. 1.0.0 runs FaceMatcher UI 2.1.1 in its place, on the same port. The old names are gone, without aliases:
 
-| v0.0.1                                                      | v1.0.0                                                                               |
+| 0.0.1                                                       | 1.0.0                                                                                |
 | ----------------------------------------------------------- | ------------------------------------------------------------------------------------ |
 | service `station`, container `fm-station`                   | service and container `face-matcher-ui`                                              |
 | image `sf-station` from `vpp/`                              | image `face-matcher-ui` from `border-control/` (`FACE_MATCHER_UI_REGISTRY`)          |

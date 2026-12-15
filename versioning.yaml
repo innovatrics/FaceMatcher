@@ -4,11 +4,11 @@ solution: TODO-solution-code
 model: A
 release_pattern: MAJOR.MINOR.PATCH(-customer_tag.build)   # Semantic Versioning
 tag_patterns:                  # one per kind, so the registry can classify every tag
-  ga:          '^v\d+\.\d+\.\d+$'
-  customer:    '^v\d+\.\d+\.\d+-(?!(?:dev|rc|tmp|SNAPSHOT)\b)[a-z0-9_]+\.\d+$'
-  pre-release: '^v\d+\.\d+\.\d+-(?:(?!(?:dev|rc|tmp|SNAPSHOT)\b)[a-z0-9_]+\.\d+\.)?rc\.\d+$'
-  internal:    '^v\d+\.\d+\.\d+-tmp\..+$'   # never delivered
-  ignore:      []
+  ga:          '^\d+\.\d+\.\d+$'
+  customer:    '^\d+\.\d+\.\d+-(?!(?:dev|rc|tmp|SNAPSHOT)\b)[a-z0-9_]+\.\d+$'
+  pre-release: '^\d+\.\d+\.\d+-(?:(?!(?:dev|rc|tmp|SNAPSHOT)\b)[a-z0-9_]+\.\d+\.)?rc\.\d+$'
+  internal:    '^\d+\.\d+\.\d+-tmp\..+$'   # never delivered
+  ignore:      ['^v1\.0\.0$']   # a tag from before this file; superseded by 0.0.1
 variant_patterns: []
 canonical_repository: github.com/innovatrics/facematcher
 former_repositories: []
