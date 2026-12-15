@@ -16,7 +16,7 @@ Every release is a Git tag `v<release>` and a GitHub release of this repository.
 - SeaweedFS Admin UI added to the dependencies.
 - The product names are written as one word: FaceMatcher, SmartCorridor.
 
-## 0.0.1 - 2026-12-14
+## 0.0.1 - 2026-09-29
 
 The last state of the package with SmartFace Station, kept as a release of its own. No further releases are planned on this line.
 
