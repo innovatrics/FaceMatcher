@@ -3,7 +3,7 @@
 # The images themselves are pinned in .env, docker-compose.override.yml and
 # dependencies/docker-compose.yml; the versions below repeat those pins.
 solution: TODO-solution-code
-release: 1.0.0
+release: 4.43.2
 kind: ga
 date: 2026-12-14
 components:
@@ -14,4 +14,4 @@ components:
   seaweedfs: "4.16"               # third-party
   pgadmin4: "9.19"                # third-party
 requires: {}
-source: github.com/innovatrics/facematcher @ 1.0.0
+source: github.com/innovatrics/facematcher @ 4.43.2
