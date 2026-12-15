@@ -10,7 +10,7 @@ tag_patterns:                  # one per kind of build, so every tag can be clas
   customer:    '^\d+\.\d+\.\d+-(?!(?:dev|rc|tmp|SNAPSHOT)\b)[a-z0-9_]+\.\d+$'
   pre-release: '^\d+\.\d+\.\d+-(?:(?!(?:dev|rc|tmp|SNAPSHOT)\b)[a-z0-9_]+\.\d+\.)?rc\.\d+$'
   internal:    '^\d+\.\d+\.\d+-tmp\..+$'   # never delivered
-  ignore:      ['^v1\.0\.0$']   # a tag from before this file; superseded by 4.43.1
+  ignore:      []
 variant_patterns: []
 canonical_repository: github.com/innovatrics/facematcher
 former_repositories: []
