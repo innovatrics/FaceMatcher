@@ -10,7 +10,6 @@ Every release is a Git tag `<release>` and a GitHub release of this repository. 
 | FaceMatcher UI | `2.1.2`           |
 
 - FaceMatcher UI 2.1.2.
-
 - `scripts/check-release.sh` and the release-check workflow check a release before and at its tag.
 
 ## 4.43.2 - 2026-12-15
