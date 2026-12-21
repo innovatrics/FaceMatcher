@@ -2,7 +2,14 @@
 
 Every release is a Git tag `<release>` and a GitHub release of this repository. The numbering is described in the README, section [Versioning](README.md#versioning).
 
-## Unreleased
+## 4.43.3 - 2026-12-21
+
+| Component      | Version           |
+| -------------- | ----------------- |
+| Platform       | `v5_4.43.0.10149` |
+| FaceMatcher UI | `2.1.2`           |
+
+- FaceMatcher UI 2.1.2.
 
 - `scripts/check-release.sh` and the release-check workflow check a release before and at its tag.
 
