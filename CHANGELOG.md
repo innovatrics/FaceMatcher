@@ -2,6 +2,10 @@
 
 Every release is a Git tag `<release>` and a GitHub release of this repository. The numbering is described in the README, section [Versioning](README.md#versioning).
 
+## Unreleased
+
+- `scripts/check-release.sh` and the release-check workflow check a release before and at its tag.
+
 ## 4.43.2 - 2026-12-15
 
 | Component      | Version           |

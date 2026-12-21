@@ -142,6 +142,7 @@ A release of FaceMatcher is a Git tag `<release>` and a GitHub release of this r
 - `VERSION` - the release this directory holds, and the versions of its components. The images are pinned in `.env` and the compose files.
 - `CHANGELOG.md` - what changed in each release
 - `versioning.yaml` - the numbering, the tag patterns and the supported lines
+- `scripts/check-release.sh` - checks that the three agree with the pins and with each other; it runs on every pull request and on every tag
 
 | Release | Platform          | Web UI                        |
 | ------- | ----------------- | ----------------------------- |
