@@ -10,7 +10,7 @@ FaceMatcher is a real-time face identification server. It processes video stream
 
 1. Install `Docker` and `docker compose` on the host machine.
 2. Login to container registry `docker login registry.dot.innovatrics.com -u <username> -p <password>`. The credentials are available in our [Customer Portal](https://customerportal.innovatrics.com/). The images are not public. Your account needs the right to pull from two projects of the registry: `vpp/` (the platform) and `border-control/` (FaceMatcher UI). If a pull is refused with `unauthorized`, your account lacks that right; ask your Innovatrics contact for it.
-3. Identify hardware id (hwid) for your machine with command `docker run --rm registry.dot.innovatrics.com/vpp/license-manager:3.2.7`.
+3. Identify hardware id (hwid) for your machine with command `docker run --rm registry.dot.innovatrics.com/border-control/vpp/license-manager:3.2.7`.
 4. The registry holds the images only, never a license. The license is separate: buy it, or ask your Innovatrics sales representative for a trial; generate `iengine.lic` for this machine's hardware id in the [Customer Portal](https://customerportal.innovatrics.com/) and copy it to `secrets/`.
 5. Run `run.sh`.
 
