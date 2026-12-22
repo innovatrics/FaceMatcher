@@ -2,6 +2,16 @@
 
 Every release is a Git tag `<release>` and a GitHub release of this repository. The numbering is described in the README, section [Versioning](README.md#versioning).
 
+## 4.43.4 - 2026-12-22
+
+| Component      | Version           |
+| -------------- | ----------------- |
+| Platform       | `v5_4.43.0.10149` |
+| FaceMatcher UI | `2.2.0`           |
+
+- FaceMatcher UI 2.2.0: the screens are arranged as in SmartFace Station again, in the new look. A camera setting with presets is one select of its presets and *Custom*, forms and drawers keep what is typed while a save runs and say when a save fails, and every screen works from 360 px wide. No setting of the package changes.
+- Security updates of the system packages and libraries in the FaceMatcher UI image.
+
 ## 4.43.3 - 2026-12-21
 
 | Component      | Version           |
