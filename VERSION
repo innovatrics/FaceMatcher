@@ -3,15 +3,15 @@
 # The images themselves are pinned in .env, docker-compose.override.yml and
 # dependencies/docker-compose.yml; the versions below repeat those pins.
 solution: S.SCE
-release: 4.43.3
+release: 4.43.4
 kind: ga
-date: 2026-12-21
+date: 2026-12-22
 components:
   vpp-platform: v5_4.43.0.10149   # service, registry.dot.innovatrics.com/vpp/, VERSION in .env
-  face-matcher-ui: 2.1.2          # frontend, registry.dot.innovatrics.com/border-control/, FACE_MATCHER_UI_VERSION in .env
+  face-matcher-ui: 2.2.0          # frontend, registry.dot.innovatrics.com/border-control/, FACE_MATCHER_UI_VERSION in .env
   postgres: "18.6"                # third-party
   rabbitmq: 4.3.6-management      # third-party
   seaweedfs: "4.16"               # third-party
   pgadmin4: "9.19"                # third-party
 requires: {}
-source: github.com/innovatrics/facematcher @ 4.43.3
+source: github.com/innovatrics/facematcher @ 4.43.4
