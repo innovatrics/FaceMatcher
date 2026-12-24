@@ -2,6 +2,17 @@
 
 Every release is a Git tag `<release>` and a GitHub release of this repository. The numbering is described in the README, section [Versioning](README.md#versioning).
 
+## 4.43.5 - 2026-12-24
+
+| Component      | Version           |
+| -------------- | ----------------- |
+| Platform       | `v5_4.43.0.10149` |
+| FaceMatcher UI | `2.2.0`           |
+
+- The platform images, `license-manager` included, are read from `registry.dot.innovatrics.com/vpp/docker/`. Your registry account needs the right to pull from it.
+- `scripts/check-release.sh` stops a release whose files name another path for the platform images.
+- The versions of the components do not change.
+
 ## 4.43.4 - 2026-12-22
 
 | Component      | Version           |
