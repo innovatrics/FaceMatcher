@@ -7,7 +7,7 @@ release: 4.43.4
 kind: ga
 date: 2026-12-22
 components:
-  vpp-platform: v5_4.43.0.10149   # service, registry.dot.innovatrics.com/vpp/, VERSION in .env
+  vpp-platform: v5_4.43.0.10149   # service, registry.dot.innovatrics.com/vpp/docker/, VERSION in .env
   face-matcher-ui: 2.2.0          # frontend, registry.dot.innovatrics.com/border-control/, FACE_MATCHER_UI_VERSION in .env
   postgres: "18.6"                # third-party
   rabbitmq: 4.3.6-management      # third-party
