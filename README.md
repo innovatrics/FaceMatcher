@@ -146,7 +146,6 @@ A release of FaceMatcher is a Git tag `<release>` and a GitHub release of this r
 
 | Release | Platform          | Web UI                        |
 | ------- | ----------------- | ----------------------------- |
-| 4.43.5  | `v5_4.43.0.10149` | FaceMatcher UI `2.2.0`        |
 | 4.43.4  | `v5_4.43.0.10149` | FaceMatcher UI `2.2.0`        |
 | 4.43.3  | `v5_4.43.0.10149` | FaceMatcher UI `2.1.2`        |
 | 4.43.2  | `v5_4.43.0.10149` | FaceMatcher UI `2.1.1`        |
